@@ -1,0 +1,96 @@
+# AWS Lambda Demo - User Data Processor
+# Python + AWS Lambda specific .gitignore
+# Project: aws-lambda-demo by Cloud-Data-Science
+# Created: 2026
+
+# Python
+*.py[cod]
+*$py.class
+__pycache__/
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# AWS Lambda Deployment
+*.zip
+lambda-package/
+lambda-deployment/
+package/
+.aws-sam/
+samconfig.toml
+
+# AWS Credentials & Config (CRITICAL - Never commit!)
+.aws/
+*.pem
+*.key
+credentials
+config
+.env
+.env.local
+.env.*.local
+
+# DynamoDB Local
+dynamodb_local_latest/
+*.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.out
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+.cache/
+
+# BobGuard workspace
+.bobguard/
+
+# Project specific
+user_data_samples/
+test_events/
+local_dynamodb/
