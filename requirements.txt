@@ -1,26 +1,19 @@
-# AWS Lambda Dependencies
-# This file contains DEPRECATED and VULNERABLE packages that BobGuard will detect
+# AWS Lambda Dependencies - FIXED by BobGuard
+# All packages updated to latest secure versions
 
-# DEPRECATED: boto3 0.0.1 is extremely old (current is 1.34.x)
-# BobGuard should flag this and recommend updating to latest version
-boto3==0.0.1
+# Updated from 0.0.1 to 1.34.51
+boto3==1.34.51
 
-# VULNERABLE: requests 2.6.0 has known security vulnerabilities (CVE-2018-18074)
-# BobGuard should flag this critical security issue
-requests==2.6.0
+# Updated from 2.6.0 to 2.31.0
+requests==2.31.0
 
-# DEPRECATED: urllib3 1.10 is outdated (current is 2.x)
-# Has compatibility issues with modern Python
-urllib3==1.10
+# Updated from 1.10 to 2.2.0
+urllib3==2.2.0
 
-# VULNERABLE: pyyaml 3.12 has arbitrary code execution vulnerability (CVE-2017-18342)
-# BobGuard should flag this as critical
-pyyaml==3.12
+# Updated from 3.12 to 6.0.1
+pyyaml==6.0.1
 
-# UNPINNED: This is bad practice, should specify exact version
-# BobGuard should recommend pinning to specific version
-python-dateutil
+# Updated from unpinned to 2.8.2
+python-dateutil==2.8.2
 
-# DEPRECATED: simplejson is no longer needed (json is built-in)
-# BobGuard should recommend removing this dependency
-simplejson==3.8.0
+# REMOVED: simplejson (unnecessary, use built-in alternative)
