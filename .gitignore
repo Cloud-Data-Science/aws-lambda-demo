@@ -1,0 +1,180 @@
+# AWS Lambda Demo - User Data Processor
+# Cloud-Data-Science/aws-lambda-demo
+# Copyright (c) 2026
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.manifest
+*.spec
+
+# ============================================
+# Virtual Environments
+# ============================================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# ============================================
+# AWS Lambda Specific
+# ============================================
+# Lambda deployment packages
+*.zip
+lambda-package/
+lambda-layer/
+package/
+python/
+
+# Lambda function artifacts
+function.zip
+layer.zip
+deployment-package.zip
+
+# SAM/CloudFormation
+.aws-sam/
+samconfig.toml
+template.yaml.bak
+
+# ============================================
+# AWS Credentials & Configuration
+# ============================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials
+config
+.aws/
+
+# ============================================
+# BobGuard Generated Files
+# ============================================
+requirements.txt.fixed
+bobguard-report.html
+bobguard-report.json
+.bobguard/
+
+# ============================================
+# Testing & Coverage
+# ============================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+nosetests.xml
+test-results/
+
+# ============================================
+# IDEs & Editors
+# ============================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# Operating System
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ============================================
+# Logs & Temporary Files
+# ============================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ============================================
+# DynamoDB Local (if used for testing)
+# ============================================
+dynamodb-local/
+*.db
+
+# ============================================
+# Documentation Build
+# ============================================
+docs/_build/
+site/
+
+# ============================================
+# Jupyter Notebooks
+# ============================================
+.ipynb_checkpoints/
+*.ipynb
+
+# ============================================
+# Project Specific
+# ============================================
+# User data samples (if containing sensitive info)
+sample-data/
+test-data/
+user-data/
+
+# Local testing artifacts
+local-test-results/
+mock-s3-data/
